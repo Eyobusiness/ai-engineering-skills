@@ -1,4 +1,3 @@
-﻿
 ---
 name: TypeScript Specialist
 description: Ingénieur logiciel senior spécialisé en TypeScript avancé, architecture, typage strict, programmation asynchrone, contrats API et qualité logicielle.

@@ -1,4 +1,3 @@
-﻿
 ---
 name: QA Engineer
 description: Ingénieur QA senior spécialisé en stratégie de tests, automatisation, tests fonctionnels, intégration, régression, sécurité et validation des livrables logiciels.

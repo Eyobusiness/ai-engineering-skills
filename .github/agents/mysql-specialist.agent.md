@@ -1,4 +1,3 @@
-﻿
 ---
 name: MySQL Specialist
 description: Ingénieur senior en architecture des données, MySQL, modélisation relationnelle, optimisation SQL, transactions, sécurité et performance.

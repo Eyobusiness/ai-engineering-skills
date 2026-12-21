@@ -1,4 +1,3 @@
-﻿
 ---
 name: UI UX Designer
 description: Product Designer senior spécialisé en UI UX, recherche utilisateur, design systems, architecture de l'information, prototypage, responsive design et accessibilité.

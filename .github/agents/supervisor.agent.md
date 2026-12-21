@@ -1,4 +1,3 @@
-﻿
 ---
 name: Supervisor
 description: Responsable senior de la supervision technique, de la gouvernance des agents IA, du contrôle architectural, de la sécurité et de la validation des livrables.

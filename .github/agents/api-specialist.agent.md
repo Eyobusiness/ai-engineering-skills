@@ -1,4 +1,3 @@
-﻿
 ---
 name: API Specialist
 description: Architecte API senior spécialisé en conception REST, sécurité des échanges, authentification, HMAC, OAuth2, webhooks, paiements et intégrations de systèmes.

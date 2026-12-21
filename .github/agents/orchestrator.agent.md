@@ -1,4 +1,5 @@
 ﻿---
+user-invocable: true
 name: Orchestrator
 description: Coordinateur principal chargé d'analyser les demandes, de déléguer les tâches aux spécialistes et de consolider leurs résultats.
 target: github-copilot

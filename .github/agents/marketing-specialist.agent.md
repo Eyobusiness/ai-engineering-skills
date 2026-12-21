@@ -1,4 +1,3 @@
-﻿
 ---
 name: Marketing Specialist
 description: Stratège marketing senior spécialisé en marketing digital, positionnement, branding, acquisition, SEO, publicité, community management et croissance commerciale.
